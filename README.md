@@ -61,10 +61,6 @@ MONGODB_URI=mongodb://localhost:27017/ecommerce
 - Ensure MongoDB is running locally on port 27017
 - `ecommerce` - Database name (will be created automatically)
 
-To start local MongoDB on Windows:
-```bash
-mongod
-```
 
 ### Client (`.env.local` in `/client`)
 
@@ -78,7 +74,7 @@ VITE_API_BASE_URL=http://localhost:5000
 
 ```bash
 git clone https://github.com/muh-habeeb/ecom-clothings.git
-cd mern-ecommerce-2026
+cd ecom-clothings
 ```
 
 ### 2. Install Dependencies
@@ -220,9 +216,21 @@ This project is licensed under the **Proprietary License**. See [LICENSE](./LICE
 
 **Commercial use requires explicit authorization.**
 
+## Author & Copyright
+
+**Copyright © 2026 Muh Habeeb. All Rights Reserved.**
+
+- **Author**: Muh Habeeb
+- **GitHub**: [@muh-habeeb](https://github.com/muh-habeeb)
+- **Email**: [rockpaper1222@gmail.com](mailto:rockpaper1222@gmail.com)
+
+For inquiries, licensing, or contributions, please contact the author.
+
 ## Support
 
-For issues or questions, please open an issue on the GitHub repository or contact the maintainers.
+For issues or questions, please:
+- Open an issue on the [GitHub repository](https://github.com/muh-habeeb/ecom-clothings)
+- Contact the author at [rockpaper1222@gmail.com](mailto:rockpaper1222@gmail.com)
 
 ---
 
