@@ -43,6 +43,29 @@ RAZORPAY_KEY_ID=your_razorpay_key_id
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret
 ```
 
+#### MongoDB Connection Options
+
+**Option 1: MongoDB Atlas (Cloud)**
+```
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/ecommerce
+```
+Replace:
+- `<username>` - Your Atlas username
+- `<password>` - Your Atlas password
+- `ecommerce` - Database name (create this in Atlas)
+
+**Option 2: Local MongoDB**
+```
+MONGODB_URI=mongodb://localhost:27017/ecommerce
+```
+- Ensure MongoDB is running locally on port 27017
+- `ecommerce` - Database name (will be created automatically)
+
+To start local MongoDB on Windows:
+```bash
+mongod
+```
+
 ### Client (`.env.local` in `/client`)
 
 ```
